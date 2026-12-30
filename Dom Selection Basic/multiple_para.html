@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>multiple para</title>
+</head>
+<body>
+    <h1>change the text of multiple paragraph using class selector</h1>
+    <p class="para">Lorem ipsum dolor sit amet.</p>
+    <p class="para">Lorem Iusto, dolor?.</p>
+    <p class="para"> dolor sit amet.</p>
+    <button onclick="box()">click me</button>
+    <script>
+        function box()
+        {
+         const a = document.getElementsByClassName("para");
+            a[0].innerHTML="hello"; 
+            a[1].innerHTML="world"; 
+            a[2].innerHTML="javascript";     
+        }
+    </script>
+</body>
+</html>

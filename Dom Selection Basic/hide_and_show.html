@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hide and show</title>
+</head>
+<body>
+    <h1 id="para">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Libero, necessitatibus.</h1>
+    <button onclick="btn1()">Hide</button>
+    <button onclick="btn2()">Show</button>
+    <script>
+        function btn1()
+        {
+            document.getElementById("para").style.display="none";
+        }
+        function btn2()
+        {
+            document.getElementById("para").style.display="block"
+        }
+    </script>
+</body>
+</html>

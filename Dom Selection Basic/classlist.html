@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    <h1>class list tag</h1>
+    <div id="fit">
+         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum consectetur reprehenderit tempora reiciendis maiores pariatur nam ea ullam dolor. Illo eligendi quidem minima officiis, recusandae itaque beatae, sint cupiditate atque ipsam, excepturi perferendis. Vero id est libero! Quia obcaecati odit consectetur ipsam nesciunt. Vitae harum aspernatur sit voluptate. Quae harum saepe qui consequuntur, libero similique magni atque possimus dolores suscipit laudantium pariatur explicabo! Omnis vitae molestiae, tempora officia quaerat cupiditate quidem laborum nobis porro officiis iusto maxime, tempore reiciendis nulla amet repudiandae. Voluptatibus atque quibusdam ullam provident omnis porro vel, esse facere ipsum, nesciunt ducimus explicabo, facilis quos necessitatibus molestias.</p>
+    </div>
+    <button onclick="btn()">Click me</button>
+    <script>
+        let count=0;
+        function btn()
+        {
+            count++;
+            if(count%2==0){
+                
+                document.getElementsByTagName("p")[0].style.backgroundColor="orange";
+            }
+            else{
+
+                  document.getElementsByTagName("p")[0].style.border="red";
+            }
+           
+        }
+        
+        
+    </script>
+</body>
+</html>

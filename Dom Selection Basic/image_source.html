@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Image source using a button</h1>
+    <img src="../bed.avif" src="image" id="link">
+    <button onclick="btn()">click me</button>
+    <button onclick="btn1()">Reset</button>
+
+    <script>
+        function btn()
+        {
+            document.getElementById("link").src="bedhover.avif";
+        }
+        function btn1()
+        {
+            document.getElementById("link").src="bed.avif";
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>change the background color of all the list</h1>
+    <ul>
+        <li>apple</li>
+        <li>Banana</li>
+        <li>Pineapple</li>
+    </ul>
+    <button onclick="btn()">click me</button>
+    <script>
+        function btn()
+        {
+           const a= document.getElementsByTagName("li");
+           for(let i=0;i<a.length;i++)
+           {
+            a[i].style.backgroundColor="pink";
+           }
+        }
+    </script>
+</body>
+</html>
