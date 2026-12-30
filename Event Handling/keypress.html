@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Display the keyboard key pressed by the user</h1>
+    <input type="text" id="pa" onkeydown="board()">
+    <p id="para"></p>
+    <!-- <button onclick="key()">Click me</button> -->
+    <script>
+        function board()
+        {
+            let a=document.getElementById("pa").value;
+            document.getElementById("para").innerText=a;
+        }
+    </script>
+</body>
+</html>

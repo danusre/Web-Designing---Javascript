@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Create a button that changes its text every time it is clicked.</h1>
+    <button onclick="btn()">click me</button>
+    <p id="para"></p>
+    <script>
+       
+        let a=["hello","world","click","change text"];  
+        let b=0;
+        function btn()
+        {
+            document.getElementById("para").innerText=a[b];
+            b++;
+            if(b>=5)
+        {
+            b=0;
+        }
+        }
+    </script>
+</body>
+</html>

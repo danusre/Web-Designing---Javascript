@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    <h1>Display the message when user click</h1>
+    <p id="para"></p>
+    <button onclick="show()">Click me</button>
+    <button onclick="hide()">Reset</button>
+    <script>
+        function show()
+        {
+            document.getElementById("para").innerHTML="Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem unde ullam ipsa, voluptatem aliquam dignissimos similique quasi, reprehenderit numquam natus atque id et vero incidunt, iure eveniet modi voluptates sapiente eligendi nesciunt? Necessitatibus magni eius eaque ex suscipit, doloremque voluptates? Quaerat ipsa aut asperiores perspiciatis minima repellat quos voluptatibus iusto!";   
+        }
+        function hide(){
+            document.getElementById("para").style.display="none";
+        }
+    </script>
+</body>
+</html>

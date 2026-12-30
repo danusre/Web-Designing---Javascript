@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .light{
+            background-color: rgb(38, 39, 39);
+            color:white;
+        }
+    </style>
+</head>
+<body>
+    <h1>create a light mode and dark mode toggle</h1>
+    <button onclick="dark()">Click me</button>
+    <script>
+        function dark()
+        {
+            document.body.classList.toggle("light");
+        }
+    </script>
+</body>
+</html>

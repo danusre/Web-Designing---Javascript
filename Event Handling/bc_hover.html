@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Background color hover</h1>
+    <button  onmouseover="move()">Hover me </button>
+    <script>
+        
+        let d=["red","blue","black","pink","skyblue"];
+         let g=0;
+        function move()
+        {
+        document.body.style.backgroundColor=d[g];
+        g++;
+        if(g>=5)
+        {
+            g=0;
+        }
+        }
+        
+    </script>
+</body>
+</html>

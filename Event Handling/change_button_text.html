@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Display the selected dropdown value.</h1>
+    <select id="lov" onchange="change()">
+        <option value="">Choose the option</option>
+        <option value="Danusree">Danusree</option>
+        <option value="Ramya">Ramya</option>
+        <option value="Hema">Hema</option>
+        <option value="Sowmiya">Sowmiya</option>
+    </select>
+    <p id="para"></p>
+    <script>
+        function change()
+        {
+            let a = document.getElementById("lov").value;
+            document.getElementById("para").innerHTML=a;
+        }
+    </script>
+</body>
+</html>
